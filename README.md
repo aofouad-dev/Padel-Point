@@ -6,13 +6,12 @@ A Flutter app for booking padel courts online. Players find a court, pick a date
 
 | Name | Student ID | Part of the app |
 |---|---|---|
-| _Member 1_ | | Database: `models/`, `services/database_helper.dart` |
+| Ahmed Osama | | Project setup, app shell and theme |
 | _Member 2_ | | Login, register, profile screens |
 | _Member 3_ | | Courts list, court details, search |
 | _Member 4_ | | Booking screen, my bookings, booking details |
 | _Member 5_ | | Admin screens: manage courts, court form, all bookings |
 
-(Suggested split so every member has their own commits. Change it to match your team.)
 
 ## How to run
 
