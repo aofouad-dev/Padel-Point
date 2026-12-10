@@ -7,7 +7,7 @@ A Flutter app for booking padel courts online. Players find a court, pick a date
 | Name | Student ID | Part of the app |
 |---|---|---|
 | Ahmed Osama | 202300391 | Project setup, app shell and theme |
-| Mohammed Reda | 202301778 | Login, register, profile screens |
+| Mohammed Reda | 202301778 | Add database helper, models and login screens |
 | _Member 3_ | | Courts list, court details, search |
 | _Member 4_ | | Booking screen, my bookings, booking details |
 | _Member 5_ | | Admin screens: manage courts, court form, all bookings |
